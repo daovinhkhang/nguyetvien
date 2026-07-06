@@ -1,0 +1,11 @@
+{
+  "name": "nguyetvien",
+  "version": "1.0.0",
+  "description": "Facebook Dating interactive confession web app for Nguyet Vien",
+  "scripts": {
+    "dev": "npx http-server -p 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
